@@ -1,0 +1,7 @@
+com\company\deploymentdemo\controller\ProductController.class
+com\company\deploymentdemo\repository\ProductRepository.class
+com\company\deploymentdemo\config\WebConfig.class
+com\company\deploymentdemo\DeploymentDemoApplication.class
+com\company\deploymentdemo\config\DataSeeder.class
+com\company\deploymentdemo\controller\HealthController.class
+com\company\deploymentdemo\model\Product.class
